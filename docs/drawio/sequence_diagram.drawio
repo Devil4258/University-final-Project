@@ -1,0 +1,34 @@
+<mxfile host="app.diagrams.net" modified="2026-11-25T12:00:00.000Z" agent="Mozilla/5.0" version="24.0.0">
+  <diagram id="diag_0" name="Sequence Diagram">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+<mxCell id="actor_user" value="Citizen" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="60" y="40" width="30" height="60" as="geometry"/></mxCell>
+<mxCell id="part_ui" value="React UI" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="200" y="50" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="part_api" value="Express API" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="380" y="50" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="part_auth" value="Firebase Auth" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="560" y="50" width="100" height="40" as="geometry"/></mxCell>
+<mxCell id="part_db" value="MongoDB Atlas" style="shape=cylinder3;whiteSpace=wrap;html=1;size=10;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="740" y="40" width="100" height="50" as="geometry"/></mxCell>
+
+<mxCell id="line_user" style="edgeStyle=none;html=1;dashed=1;endArrow=none;" edge="1" parent="1" source="actor_user"><mxGeometry relative="1" as="geometry"><mxPoint x="75" y="600" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="line_ui" style="edgeStyle=none;html=1;dashed=1;endArrow=none;" edge="1" parent="1" source="part_ui"><mxGeometry relative="1" as="geometry"><mxPoint x="250" y="600" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="line_api" style="edgeStyle=none;html=1;dashed=1;endArrow=none;" edge="1" parent="1" source="part_api"><mxGeometry relative="1" as="geometry"><mxPoint x="430" y="600" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="line_auth" style="edgeStyle=none;html=1;dashed=1;endArrow=none;" edge="1" parent="1" source="part_auth"><mxGeometry relative="1" as="geometry"><mxPoint x="610" y="600" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="line_db" style="edgeStyle=none;html=1;dashed=1;endArrow=none;" edge="1" parent="1" source="part_db"><mxGeometry relative="1" as="geometry"><mxPoint x="790" y="600" as="targetPoint"/></mxGeometry></mxCell>
+
+<mxCell id="m1" value="1. Click 'Pay Contribution'" style="edgeStyle=none;html=1;endArrow=block;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="75" y="140" as="sourcePoint"/><mxPoint x="250" y="140" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="m2" value="2. Show Payment Form Modal" style="edgeStyle=none;html=1;dashed=1;endArrow=open;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="250" y="180" as="sourcePoint"/><mxPoint x="75" y="180" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="m3" value="3. Submit Amount &amp; Phone" style="edgeStyle=none;html=1;endArrow=block;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="75" y="230" as="sourcePoint"/><mxPoint x="250" y="230" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="m4" value="4. POST /contributions (Bearer JWT)" style="edgeStyle=none;html=1;endArrow=block;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="250" y="270" as="sourcePoint"/><mxPoint x="430" y="270" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="m5" value="5. verifyIdToken(token)" style="edgeStyle=none;html=1;endArrow=block;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="430" y="310" as="sourcePoint"/><mxPoint x="610" y="310" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="m6" value="6. Return Decoded User {uid, email}" style="edgeStyle=none;html=1;dashed=1;endArrow=open;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="610" y="350" as="sourcePoint"/><mxPoint x="430" y="350" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="m7" value="7. insertOne(contributionDoc)" style="edgeStyle=none;html=1;endArrow=block;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="430" y="390" as="sourcePoint"/><mxPoint x="790" y="390" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="m8" value="8. Write Acknowledged" style="edgeStyle=none;html=1;dashed=1;endArrow=open;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="790" y="430" as="sourcePoint"/><mxPoint x="430" y="430" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="m9" value="9. HTTP 200 { success: true }" style="edgeStyle=none;html=1;dashed=1;endArrow=open;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="430" y="470" as="sourcePoint"/><mxPoint x="250" y="470" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="m10" value="10. Update UI &amp; Trigger jsPDF Receipt" style="edgeStyle=none;html=1;dashed=1;endArrow=open;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="250" y="520" as="sourcePoint"/><mxPoint x="75" y="520" as="targetPoint"/></mxGeometry></mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

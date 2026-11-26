@@ -1,0 +1,35 @@
+<mxfile host="app.diagrams.net" modified="2026-11-25T12:00:00.000Z" agent="Mozilla/5.0" version="24.0.0">
+  <diagram id="diag_0" name="Class Diagram">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+<mxCell id="cls_issue" value="Issue" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+  <mxGeometry x="100" y="100" width="240" height="230" as="geometry"/>
+</mxCell>
+<mxCell id="c_att" value="- id: ObjectId&#xa;- title: String&#xa;- category: String&#xa;- location: String&#xa;- description: String&#xa;- image: String&#xa;- amount: Number&#xa;- phone: String&#xa;- status: String&#xa;- email: String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;" vertex="1" parent="cls_issue">
+  <mxGeometry y="26" width="240" height="150" as="geometry"/>
+</mxCell>
+<mxCell id="c_meth" value="+ createIssue()&#xa;+ updateStatus()&#xa;+ calculateProgress()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;borderTop=1;" vertex="1" parent="cls_issue">
+  <mxGeometry y="176" width="240" height="54" as="geometry"/>
+</mxCell>
+
+<mxCell id="cls_contrib" value="Contribution" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+  <mxGeometry x="500" y="100" width="240" height="230" as="geometry"/>
+</mxCell>
+<mxCell id="cb_att" value="- id: ObjectId&#xa;- issueId: ObjectId&#xa;- amount: Number&#xa;- name: String&#xa;- email: String&#xa;- phone: String&#xa;- address: String&#xa;- date: ISODate" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;" vertex="1" parent="cls_contrib">
+  <mxGeometry y="26" width="240" height="150" as="geometry"/>
+</mxCell>
+<mxCell id="cb_meth" value="+ recordPayment()&#xa;+ generateReceipt()" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;borderTop=1;" vertex="1" parent="cls_contrib">
+  <mxGeometry y="176" width="240" height="54" as="geometry"/>
+</mxCell>
+
+<mxCell id="cls_rel" value="1..*" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=diamond;strokeWidth=2;" edge="1" parent="1" source="cls_contrib" target="cls_issue">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

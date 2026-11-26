@@ -1,0 +1,74 @@
+<mxfile host="app.diagrams.net" modified="2026-11-25T12:00:00.000Z" agent="Mozilla/5.0" version="24.0.0">
+  <diagram id="diag_0" name="Use Case Diagram">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+<mxCell id="actor_user" value="Citizen / Reporter" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+  <mxGeometry x="60" y="220" width="40" height="80" as="geometry"/>
+</mxCell>
+<mxCell id="actor_contrib" value="Community Contributor" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+  <mxGeometry x="60" y="440" width="40" height="80" as="geometry"/>
+</mxCell>
+<mxCell id="actor_admin" value="System Admin" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+  <mxGeometry x="960" y="320" width="40" height="80" as="geometry"/>
+</mxCell>
+
+<mxCell id="sys_boundary" value="Community Cleanliness Issue Reporting Portal (CleanCity)" style="shape=rect;html=1;verticalAlign=top;fontStyle=1;whiteSpace=wrap;align=center;fillColor=#f8f9fa;strokeColor=#4B5563;strokeWidth=2;" vertex="1" parent="1">
+  <mxGeometry x="170" y="50" width="720" height="660" as="geometry"/>
+</mxCell>
+
+<mxCell id="uc_auth" value="Register / Login (OAuth &amp; Email)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#059669;strokeWidth=2;" vertex="1" parent="1">
+  <mxGeometry x="410" y="80" width="220" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="uc_report" value="Report Cleanliness Issue&#xa;(Title, Category, Photo, Location, Mobile)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#059669;strokeWidth=2;" vertex="1" parent="1">
+  <mxGeometry x="220" y="180" width="240" height="60" as="geometry"/>
+</mxCell>
+<mxCell id="uc_browse" value="Browse &amp; Filter Issues&#xa;(Category &amp; Keyword Search)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#059669;strokeWidth=2;" vertex="1" parent="1">
+  <mxGeometry x="220" y="270" width="220" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="uc_manage_own" value="Update / Delete My Reported Issues" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#059669;strokeWidth=2;" vertex="1" parent="1">
+  <mxGeometry x="220" y="350" width="230" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="uc_contribute" value="Contribute / Fund Clean-Up Drive" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2563EB;strokeWidth=2;" vertex="1" parent="1">
+  <mxGeometry x="220" y="440" width="220" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="uc_pdf" value="Download PDF Contribution Receipt" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2563EB;strokeWidth=2;" vertex="1" parent="1">
+  <mxGeometry x="220" y="520" width="230" height="50" as="geometry"/>
+</mxCell>
+
+<mxCell id="uc_stats" value="View Real-Time Community Stats" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4B5563;strokeWidth=2;" vertex="1" parent="1">
+  <mxGeometry x="430" y="620" width="220" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="uc_admin_dash" value="View Admin Analytics &amp; Metrics" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#D97706;strokeWidth=2;" vertex="1" parent="1">
+  <mxGeometry x="610" y="230" width="220" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="uc_admin_status" value="Update Issue Status (Ongoing / Ended)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#D97706;strokeWidth=2;" vertex="1" parent="1">
+  <mxGeometry x="610" y="310" width="240" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="uc_admin_users" value="Manage &amp; Delete User Accounts" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#D97706;strokeWidth=2;" vertex="1" parent="1">
+  <mxGeometry x="610" y="390" width="220" height="50" as="geometry"/>
+</mxCell>
+<mxCell id="uc_admin_audit" value="Audit Contributions &amp; Donations" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#D97706;strokeWidth=2;" vertex="1" parent="1">
+  <mxGeometry x="610" y="470" width="220" height="50" as="geometry"/>
+</mxCell>
+
+<!-- Edges -->
+<mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="actor_user" target="uc_auth"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="actor_user" target="uc_report"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="actor_user" target="uc_browse"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="actor_user" target="uc_manage_own"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="actor_contrib" target="uc_auth"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="actor_contrib" target="uc_contribute"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="actor_contrib" target="uc_pdf"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=0;entryY=0.5;" edge="1" parent="1" source="actor_user" target="uc_stats"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=1;entryY=0.5;" edge="1" parent="1" source="actor_admin" target="uc_admin_dash"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=1;entryY=0.5;" edge="1" parent="1" source="actor_admin" target="uc_admin_status"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=1;entryY=0.5;" edge="1" parent="1" source="actor_admin" target="uc_admin_users"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;entryX=1;entryY=0.5;" edge="1" parent="1" source="actor_admin" target="uc_admin_audit"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,9 @@
+{
+  "name": "community-cleanliness-portal",
+  "private": true,
+  "scripts": {
+    "auth:emulator": "npx firebase-tools emulators:start --only auth",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client"
+  }
+}
